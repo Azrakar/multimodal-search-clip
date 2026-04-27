@@ -1,0 +1,20 @@
+# Virtual Envirioments
+env/
+venv/
+.venv/
+miniconda3/
+
+# Data Bases and heavy files
+data/
+milvus/
+*.npy
+example/
+
+# Temporal Python files
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
