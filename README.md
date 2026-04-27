@@ -18,8 +18,8 @@ Before running the application, ensure you have the following installed:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Azrakar/multimodal-search-clip.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-   cd YOUR_REPO_NAME
+   git clone https://github.com/Azrakar/multimodal-search-clip.git
+   cd multimodal-search-clip
 
 2. **Create and activate the Conda environment:**
    conda create -n multimodal-search python=3.9
